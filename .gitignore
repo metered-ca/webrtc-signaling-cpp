@@ -1,0 +1,7 @@
+build/
+build-*/
+out/
+.vs/
+.vscode/
+CMakeUserPresets.json
+*.pem
